@@ -1,0 +1,249 @@
+body{
+    background: linear-gradient(135deg, #000000, #1a1a1a);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    font-family:Arial;
+}
+
+/* Container */
+.form-container{
+    width:360px;
+    padding:30px;
+    border-radius:18px;
+
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border:1px solid rgba(255,255,255,0.2);
+
+    text-align:left;
+    color:white;
+
+    transition:0.4s;
+}
+
+/* Hover */
+.form-container:hover{
+    transform: translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* Heading */
+h2{
+    text-align:center;
+    margin-bottom:15px;
+    color:#00ffcc;
+}
+
+/* Inputs */
+input{
+    width:90%;
+    padding:12px;
+    margin-top:12px;
+    border-radius:10px;
+    border:1px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.05);
+    color:white;
+    outline:none;
+    transition:0.3s;
+}
+
+input::placeholder{
+    color:#ccc;
+}
+
+input:focus{
+    border:1px solid #00ffcc;
+    box-shadow:0 0 8px #00ffcc;
+}
+
+/* Button */
+button{
+    margin-top:0px;
+    padding:12px;
+    width:100%;
+    border:none;
+    border-radius:10px;
+    background:#ff4d4d;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff1a1a;
+}
+
+.signup-container button:hover{
+    background-color: #ff1a1a;
+}
+/* Error */
+small{
+    color:#ff4d4d;
+    font-size:12px;
+    display:block;
+    margin-top:4px;
+    opacity:0;
+    transition:0.3s;
+}
+
+small.show{
+    opacity:1;
+}
+
+/* Gender */
+.gender-box{
+    display:flex;
+    justify-content:space-between;
+    margin-top:15px;
+    padding:10px;
+    border-radius:10px;
+    background: rgba(255,255,255,0.05);
+}
+
+/* Terms */
+.terms{
+    /* display:flex;
+    align-items:center; */
+    gap:0px;
+    margin-top:12px;
+    font-size:13px;
+}
+
+/* Bottom text */
+.switch-text{
+    margin-top:15px;
+    text-align:center;
+    font-size:14px;
+}
+
+.switch-text a{
+    color:#00ffcc;
+    text-decoration:none;
+}
+
+.switch-text a:hover{
+    text-decoration:underline;
+}
+
+/* Signup Container */
+.signup-container{
+    width:500px;
+    padding:30px;
+    border-radius:18px;
+
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border:1px solid rgba(255,255,255,0.2);
+
+    color:white;
+    transition:0.4s;
+}
+
+.signup-container:hover{
+    transform: translateY(-8px);
+     box-shadow:0 0 5px #ff4d4d;
+}
+
+/* Heading */
+.signup-container h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#00ffcc;
+}
+
+/* Grid Layout */
+.form-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:15px;
+}
+
+/* Input Group */
+.input-group{
+    display:flex;
+    flex-direction:column;
+}
+
+/* Inputs */
+.signup-container input{
+    width:90%;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.05);
+    color:white;
+    outline:none;
+    transition:0.3s;
+}
+
+.signup-container input:focus{
+    border:1px solid #00ffcc;
+    box-shadow:0 0 7px #00ffcc;
+}
+.signup-container label{
+    text-align: center;
+}
+/* Error */
+.signup-container small{
+    font-size:12px;
+    color:#ff4d4d;
+    margin-top:4px;
+    opacity:0;
+    transition:0.3s;
+}
+
+.signup-container small.show{
+    opacity:1;
+}
+
+/* Gender */
+.gender-box{
+    display:flex;
+    justify-content:space-around;
+    margin-top:15px;
+}
+
+/* Terms */
+.terms{
+    display:flex;
+    align-items:center;
+    
+    gap:8px;
+    margin-top:10px;
+}
+
+/* Button */
+.signup-container button{
+    margin-top:20px;
+    padding:12px;
+    width:100%;
+    border:none;
+    border-radius:10px;
+    background:#ff4d4d;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* Bottom text */
+.switch-text{
+    text-align:center;
+    margin-top:15px;
+}
+
+.switch-text a{
+    color:#00ffcc;
+}
+.terms input{
+    width: auto;
+}
+.gender-box input{
+    width: auto;
+}
+.form-container p{
+    margin-top: 30px;
+}

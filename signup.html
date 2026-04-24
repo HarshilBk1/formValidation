@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+   <div class="signup-container">
+
+    <h2>Create Account</h2>
+
+    <div class="form-grid">
+
+        <!-- Name -->
+        <div class="input-group">
+            <input type="text" id="name" placeholder="Full Name">
+            <small id="nameError"></small>
+        </div>
+
+        <!-- Email -->
+        <div class="input-group">
+            <input type="email" id="email" placeholder="Email Address">
+            <small id="emailError"></small>
+        </div>
+
+        <!-- Phone -->
+        <div class="input-group">
+            <input type="tel" id="number" placeholder="Phone Number">
+            <small id="numberError"></small>
+        </div>
+
+        <!-- Password -->
+        <div class="input-group">
+            <input type="password" id="password" placeholder="Password">
+            <small id="passError"></small>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="input-group">
+            <input type="password" id="confirmPassword" placeholder="Confirm Password">
+            <small id="confirmPasswordError"></small>
+        </div>
+
+    </div>
+
+    <!-- Gender -->
+    <div class="gender-box">
+        <label><input type="radio" name="gender"> Male</label>
+        <label><input type="radio" name="gender"> Female</label>
+    </div>
+    <small id="genderError"></small>
+
+    <!-- Terms -->
+    <div class="terms">
+        <input type="checkbox" id="terms">
+        <label>I agree to Terms & Conditions</label>
+    </div>
+    <small id="termsError"></small>
+
+    <button onclick="registerValidation()">Create Account</button>
+
+    <p class="switch-text">
+        Already have an account? 
+        <a href="./signin.html">Login .</a>
+    </p>
+
+</div>
+    
+
+<script src="./javascript/script.js"></script>
+</body>
+</html>
